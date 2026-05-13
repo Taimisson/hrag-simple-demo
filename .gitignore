@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Caches e builds
+.pytest_cache/
+pytest-cache-files-*/
+.mypy_cache/
+build/
+dist/
+
+# Indices gerados (dados podem ser grandes)
+data/index/*
+!data/index/.gitkeep
+
+# Editor
+.idea/
+.vscode/
+.DS_Store

@@ -1,0 +1,23 @@
+[project]
+name = "hrag-simple-demo"
+version = "0.1.0"
+description = "MVP didatico de RAG hierarquico em Python, com geracao local via Ollama."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "sentence-transformers>=3.0.0",
+    "rank-bm25>=0.2.2",
+    "requests>=2.32.0",
+]
+
+[project.optional-dependencies]
+faiss = ["faiss-cpu>=1.8.0"]
+test = ["pytest>=8.0"]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
